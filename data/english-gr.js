@@ -44,7 +44,7 @@ export const ENG_GR = {
   unitWord: "單元",
   title: "認識與問候",
   lead: "從校園打招呼、詢問姓名、教室用語到基礎數字與字母，輕鬆跨出國中英語的第一步！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("e00", "e00_classroom_greeting.jpg"),
     audioDesc: "Nice to meet you! 一次掌握早中晚問候、What's your name 縮寫與必備教室指令！",

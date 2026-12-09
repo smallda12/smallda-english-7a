@@ -44,7 +44,7 @@ export const ENG_L2 = {
   unitWord: "課",
   title: "What Are These?",
   lead: "學會區分遠近單複數指示代名詞（this / that / these / those），並徹底掌握名詞單複數與所有格變化規則！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("e02", "e02_zoo_animals.jpg"),
     audioDesc: "近處用 this/these，遠處用 that/those！一次記熟名詞複數加 s/es/ies 與 sheep, mice 等不規則變化！",

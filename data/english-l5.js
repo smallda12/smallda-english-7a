@@ -44,7 +44,7 @@ export const ENG_L5 = {
   unitWord: "課",
   title: "What Are You Doing?",
   lead: "學會使用現在進行式（be + V-ing）描述正在發生的動作，掌握 V-ing 拼字規則與時間、星期問答！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("e05", "e05_weekend_park.jpg"),
     audioDesc: "Look! They are flying a kite! 一次背熟 V-ing 去 e 與重複字尾規則，還有 at 點鐘、on 星期的時間介系詞！",

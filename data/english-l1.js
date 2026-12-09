@@ -44,7 +44,7 @@ export const ENG_L1 = {
   unitWord: "課",
   title: "Who Is He?",
   lead: "掌握 Be 動詞（am / is / are）的肯定、否定、疑問與簡答規則，學會用 Who 介紹家人與職業！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("e01", "e01_family_photo.jpg"),
     audioDesc: "I 配 am、You 配 are、單數配 is！一次搞懂 Be 動詞、Who 問句，還有「Yes, I am.」絕不能縮寫的大陷阱！",

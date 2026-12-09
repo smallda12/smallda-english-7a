@@ -44,7 +44,7 @@ export const ENG_L6 = {
   unitWord: "課",
   title: "There Is a Pond in the Park",
   lead: "學會用 There is / There are 表達「某處有……」，掌握 some/any、不可數名詞、就近一致與 V-ing 延伸句型！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("e06", "e06_pond_park.jpg"),
     audioDesc: "公園裡有池塘、夜市裡有小吃！千萬別再說 There have！一次搞懂 There is/are 與就近一致原則！",

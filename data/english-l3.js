@@ -45,7 +45,7 @@ export const ENG_L3 = {
   unitWord: "課",
   title: "Where Is My Watch?",
   lead: "學會用 Where 詢問人或物品位置，並精準運用 in, on, under, next to, behind, between 等地方介系詞！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("e03", "e03_messy_room.jpg"),
     audioDesc: "我的手錶跑去哪了？在桌上 on、在書包裡 in、在床下 under！一次搞懂介系詞與「鳥在樹上」的經典考點！",

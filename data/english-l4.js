@@ -44,7 +44,7 @@ export const ENG_L4 = {
   unitWord: "課",
   title: "I Can Listen to Their Songs",
   lead: "掌握助動詞 can 的能力與請求用法，並學會祈使句（Don't be...）與 Let's 建議句型！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("e04", "e04_talent_show.jpg"),
     audioDesc: "I can sing and play the guitar! 記住 can 後面接原形動詞、祈使句形容詞前加 Be、否定句用 or 的三大必考規則！",

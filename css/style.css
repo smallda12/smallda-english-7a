@@ -246,7 +246,7 @@ body.relax-space .concept-box li { margin-bottom: 18px; }
 /* Mode Navigation */
 .mode-nav {
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(8, 1fr);
   gap: 8px;
   margin-bottom: 22px;
 }
@@ -850,4 +850,38 @@ table.compare tr:nth-child(even) td { background: #f8fafc; }
   .card { padding: 18px; }
   /* 閱讀工具列在 375px 手機上會多出約 5px，允許換行 */
   .a11y-bar { flex-wrap: wrap; max-width: 100%; }
+}
+
+/* ==================== 單字專區 ==================== */
+.vocab-tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+.vocab-input { font: inherit; font-size: 1.15rem; padding: 10px 14px; border: 2px solid var(--border); border-radius: 12px; flex: 1; min-width: 0; background: var(--surface); color: inherit; }
+.vocab-input:focus { border-color: var(--primary); outline: none; }
+.vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 14px; }
+.vocab-item { border: 1.5px solid var(--border); border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; }
+.vocab-item.known { border-color: #16a34a; background: rgba(22, 163, 74, 0.06); }
+.vocab-top, .vocab-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.vocab-foot { margin-top: auto; }
+.vocab-word { font-size: 1.6rem; font-weight: 900; color: var(--primary-dark); overflow-wrap: anywhere; }
+.vocab-sound { font-size: 1.3rem; border: 1.5px solid var(--border); background: var(--surface); border-radius: 50%; width: 46px; height: 46px; cursor: pointer; flex: none; }
+.vocab-zh { font-size: 1.12rem; font-weight: 700; }
+.vocab-zh small { color: var(--primary); margin-right: 4px; }
+.vocab-ex { font: inherit; font-size: 1.02rem; text-align: left; background: var(--primary-light); color: var(--primary-dark); border: 0; border-radius: 10px; padding: 8px 12px; cursor: pointer; }
+.vocab-ex span { display: block; font-size: 0.9rem; opacity: 0.8; }
+.vocab-stage { max-width: 640px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 12px 0; font-size: 1.1rem; }
+.vocab-q { font-size: 2.2rem; font-weight: 900; color: var(--primary-dark); overflow-wrap: anywhere; }
+.vocab-modes, .vocab-opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; width: 100%; }
+.vocab-big { font: inherit; font-size: 1.35rem; font-weight: 700; padding: 18px 12px; border: 2px solid var(--border); border-radius: 16px; background: var(--surface); color: inherit; cursor: pointer; overflow-wrap: anywhere; }
+.vocab-big:hover:not(:disabled) { border-color: var(--primary); }
+.vocab-big.correct { border-color: #16a34a; background: #dcfce7; color: #14532d; }
+.vocab-big.wrong { border-color: #dc2626; background: #fee2e2; color: #7f1d1d; }
+.vocab-hint { font-size: 1.8rem; font-weight: 700; letter-spacing: 2px; white-space: pre-wrap; overflow-wrap: anywhere; }
+#vocabSpell { display: flex; gap: 10px; width: 100%; }
+.vocab-spell { font-size: 1.6rem; text-align: center; }
+.vocab-feedback { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%; border-radius: 16px; padding: 16px; border: 2px solid; }
+.vocab-feedback.ok { border-color: #16a34a; }
+.vocab-feedback.no { border-color: #dc2626; }
+.vocab-wrong { list-style: none; padding: 0; margin: 0; }
+@media (max-width: 600px) {
+  .vocab-modes, .vocab-opts { grid-template-columns: 1fr; }
+  .vocab-q { font-size: 1.8rem; }
 }

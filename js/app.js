@@ -11,6 +11,7 @@ import { mountSimulator } from "./diagrams.js";
 import { renderMindmapView } from "./mindmap.js";
 import { renderAudioView, renderVideoView } from "./media.js";
 import { renderFlashcardsView, renderQuizView, renderExamView } from "./study.js";
+import { renderVocabView } from "./vocab.js";
 
 function normalizeChapter(ch) {
   const sections = (ch.sections || []).map((s, si) => {
@@ -399,6 +400,8 @@ function switchMode(mode, jumpSecId = null) {
         if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 60);
     }
+  } else if (mode === "vocab") {
+    renderVocabView(ws, chapter, () => speakRate);
   } else if (mode === "mindmap") {
     renderMindmapView(ws, chapter, (secId) => switchMode("notes", secId));
   } else if (mode === "audio") {
